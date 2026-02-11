@@ -17,7 +17,8 @@ assignees: ''
  ### Acceptance Criteria  
    
  ```gherkin
- Given [some context]
- When [certain action is taken]
- Then [the outcome of action is observed]
+Given the user is logged into the system
+When the user clicks the "Submit Order" button
+Then the order should be saved in the database
+And a confirmation message should be displayed
  ```
